@@ -2,19 +2,19 @@ class Pilot < Formula
   desc "Your AI crew, ready to fly. Medal Social's AI-powered CLI platform."
   homepage "https://github.com/Medal-Social/Pilot"
   license "Apache-2.0"
-  version "0.7.5"
+  version "0.7.6"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Medal-Social/Pilot/releases/download/%40medalsocial/pilot%400.7.5/pilot-darwin-arm64"
-      sha256 "4fd3c86977e0d0a4d330fa34158011bc091f4afd8217bbdf67bc9882e5dceab2" # darwin-arm64
+      url "https://github.com/Medal-Social/Pilot/releases/download/%40medalsocial/pilot%400.7.6/pilot-darwin-arm64"
+      sha256 "0d18c6005b13189d742373cb1fe42649fada7e7c38706e7f0fc579144e2e9ed1" # darwin-arm64
 
       def install
         bin.install "pilot-darwin-arm64" => "pilot"
       end
     else
-      url "https://github.com/Medal-Social/Pilot/releases/download/%40medalsocial/pilot%400.7.5/pilot-darwin-x64"
-      sha256 "aea17e73977e0e78af46aae3fc140ede523fc2256f08618dc343b24868c2e1eb" # darwin-x64
+      url "https://github.com/Medal-Social/Pilot/releases/download/%40medalsocial/pilot%400.7.6/pilot-darwin-x64"
+      sha256 "ed2fd99db4feb27a8e3254798c0bb7a134afd60484581fe698b6e875764c3c06" # darwin-x64
 
       def install
         bin.install "pilot-darwin-x64" => "pilot"
@@ -24,15 +24,15 @@ class Pilot < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Medal-Social/Pilot/releases/download/%40medalsocial/pilot%400.7.5/pilot-linux-arm64"
-      sha256 "a122bce47a96cf4e79841160046d0dbca361a53fb3279d9241c62f695f50b569" # linux-arm64
+      url "https://github.com/Medal-Social/Pilot/releases/download/%40medalsocial/pilot%400.7.6/pilot-linux-arm64"
+      sha256 "5374f0dbc7f47fa81dcc3c0d0a7efee2e1f999638d7511124b93aacde5eed410" # linux-arm64
 
       def install
         bin.install "pilot-linux-arm64" => "pilot"
       end
     else
-      url "https://github.com/Medal-Social/Pilot/releases/download/%40medalsocial/pilot%400.7.5/pilot-linux-x64"
-      sha256 "5c270490c29966221fd11a30054de9da1102130d0323452bec8d689c42607757" # linux-x64
+      url "https://github.com/Medal-Social/Pilot/releases/download/%40medalsocial/pilot%400.7.6/pilot-linux-x64"
+      sha256 "ee3a3229c7f91d131a3c51b238642f57c11d6da451e65271059f1bd294c9fde4" # linux-x64
 
       def install
         bin.install "pilot-linux-x64" => "pilot"
